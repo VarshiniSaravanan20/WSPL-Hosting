@@ -1,107 +1,176 @@
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WSPL Hosting</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+/* CSS Variables */
+:root {
+    --brand-primary: #0B5ED7;
+    --brand-secondary: #12345A;
+    --neutral: #F8FAFC;
+    --text-dark: #1F2937;
+    --white: #FFFFFF;
+}
 
-    <!-- Header -->
-    <header>
-        <h1>WSPL Hosting</h1>
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        <nav>
-            <a href="#features">Features</a>
-            <a href="#pricing">Pricing</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+/* Body */
+body {
+    font-family: "Roboto", Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--neutral);
+}
 
-    <!-- Main Content -->
-    <main>
+/* Headings */
+h1, h2, h3 {
+    font-family: "Poppins", Arial, sans-serif;
+}
 
-        <!-- Features Section -->
-        <section id="features">
-            <h2>Our Features</h2>
+header h1 {
+    color: var(--white);
+}
 
-            <ul>
-                <li>SSD Storage</li>
-                <li>Free SSL Certificate</li>
-                <li>Daily Backups</li>
-                <li>24x7 Customer Support</li>
-            </ul>
-        </section>
+section h2 {
+    color: var(--brand-secondary);
+    text-align: center;
+    margin-bottom: 20px;
+}
 
-        <!-- Pricing Section -->
-        <section id="pricing">
-            <h2>Our Pricing Plans</h2>
+/* Header */
+header {
+    background-color: var(--brand-secondary);
+    color: var(--white);
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 
-            <div class="pricing-container">
+/* Navigation */
+nav {
+    display: flex;
+    gap: 25px;
+}
 
-                <!-- Starter Plan -->
-                <article class="pricing-card">
-                    <h3>Starter</h3>
-                    <p>₹199 / month</p>
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+}
 
-                    <ul>
-                        <li>10 GB SSD Storage</li>
-                        <li>1 Website</li>
-                        <li>Free SSL</li>
-                    </ul>
+nav a:hover {
+    color: #BFDBFE;
+}
 
-                    <a href="#contact" class="btn">Get Started</a>
-                </article>
+/* Main Content */
+main {
+    width: 85%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
 
-                <!-- Business Plan -->
-                <article class="pricing-card">
-                    <h3>Business</h3>
-                    <p>₹499 / month</p>
+section {
+    margin-bottom: 50px;
+}
 
-                    <ul>
-                        <li>50 GB SSD Storage</li>
-                        <li>5 Websites</li>
-                        <li>Free SSL</li>
-                        <li>Daily Backups</li>
-                    </ul>
+/* Features */
+#features ul {
+    background-color: var(--white);
+    padding: 25px 45px;
+    border-radius: 10px;
+}
 
-                    <a href="#contact" class="btn">Get Started</a>
-                </article>
+#features li {
+    margin-bottom: 10px;
+}
 
-                <!-- Pro Plan -->
-                <article class="pricing-card">
-                    <h3>Pro</h3>
-                    <p>₹999 / month</p>
+/* Pricing */
+.pricing-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
 
-                    <ul>
-                        <li>100 GB SSD Storage</li>
-                        <li>Unlimited Websites</li>
-                        <li>Free SSL</li>
-                        <li>Daily Backups</li>
-                        <li>Priority 24x7 Support</li>
-                    </ul>
+.pricing-card {
+    flex: 1;
+    min-width: 220px;
+    padding: 25px;
+    background-color: var(--white);
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
 
-                    <a href="#contact" class="btn">Get Started</a>
-                </article>
+.pricing-card h3 {
+    color: var(--brand-primary);
+    margin-bottom: 10px;
+}
 
-            </div>
-        </section>
+.price {
+    color: var(--brand-secondary);
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
 
-        <!-- Contact Section -->
-        <section id="contact">
-            <h2>Contact Us</h2>
-            <p>Email: support@wsplhosting.com</p>
-            <p>We are available 24x7 to help you.</p>
-        </section>
+.pricing-card ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
 
-    </main>
+/* Button */
+.btn {
+    display: inline-block;
+    background-color: var(--brand-primary);
+    color: var(--white);
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
 
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2026 WSPL Hosting. All rights reserved.</p>
-    </footer>
+.btn:hover {
+    background-color: var(--brand-secondary);
+}
 
-</body>
-</html>
+/* Contact */
+#contact {
+    background-color: #DBEAFE;
+    color: var(--text-dark);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background-color: var(--brand-secondary);
+    color: var(--white);
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    main {
+        width: 90%;
+    }
+
+    .pricing-container {
+        flex-direction: column;
+    }
+}
