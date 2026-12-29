@@ -1,5 +1,8 @@
 
-/* CSS Variables */
+/* =================================
+   1. CSS VARIABLES
+================================= */
+
 :root {
     --brand-primary: #0B5ED7;
     --brand-secondary: #12345A;
@@ -8,14 +11,24 @@
     --white: #FFFFFF;
 }
 
-/* Reset */
-* {
+
+/* =================================
+   2. BOX SIZING RESET
+================================= */
+
+*,
+*::before,
+*::after {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Body */
+
+/* =================================
+   3. BODY AND TYPOGRAPHY
+================================= */
+
 body {
     font-family: "Roboto", Arial, sans-serif;
     line-height: 1.6;
@@ -23,48 +36,52 @@ body {
     background-color: var(--neutral);
 }
 
-/* Headings */
-h1, h2, h3 {
+h1,
+h2,
+h3 {
     font-family: "Poppins", Arial, sans-serif;
 }
 
-header h1 {
-    color: var(--white);
-}
 
-section h2 {
-    color: var(--brand-secondary);
-    text-align: center;
-    margin-bottom: 20px;
-}
+/* =================================
+   4. NAVIGATION BAR - FLEXBOX
+================================= */
 
-/* Header */
-header {
+.navbar {
     background-color: var(--brand-secondary);
     color: var(--white);
     padding: 20px 8%;
+
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
-/* Navigation */
-nav {
+.navbar h1 {
+    color: var(--white);
+}
+
+.navbar nav {
     display: flex;
+    align-items: center;
     gap: 25px;
 }
 
-nav a {
+.navbar nav a {
     color: var(--white);
     text-decoration: none;
     font-weight: bold;
 }
 
-nav a:hover {
+.navbar nav a:hover {
     color: #BFDBFE;
 }
 
-/* Main Content */
+
+/* =================================
+   5. MAIN CONTENT
+================================= */
+
 main {
     width: 85%;
     max-width: 1100px;
@@ -75,7 +92,74 @@ section {
     margin-bottom: 50px;
 }
 
-/* Features */
+section h2 {
+    color: var(--brand-secondary);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+/* =================================
+   6. HERO SECTION - FLEXBOX
+================================= */
+
+.hero {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    padding: 60px 0;
+    width: 100%;
+}
+
+/* Both columns share equal width */
+
+.hero-content,
+.hero-visual {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+/* Hero Text */
+
+.hero-content h2 {
+    color: var(--brand-secondary);
+    text-align: left;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    margin-bottom: 25px;
+}
+
+/* Hero Illustration */
+
+.hero-visual {
+    background-color: #DBEAFE;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.hosting-illustration span {
+    font-size: 75px;
+}
+
+.hosting-illustration h3 {
+    color: var(--brand-secondary);
+    margin: 15px 0;
+}
+
+.hosting-illustration p {
+    color: var(--text-dark);
+}
+
+
+/* =================================
+   7. FEATURES SECTION
+================================= */
+
 #features ul {
     background-color: var(--white);
     padding: 25px 45px;
@@ -86,7 +170,11 @@ section {
     margin-bottom: 10px;
 }
 
-/* Pricing */
+
+/* =================================
+   8. PRICING SECTION
+================================= */
+
 .pricing-container {
     display: flex;
     gap: 20px;
@@ -120,7 +208,11 @@ section {
     margin-bottom: 20px;
 }
 
-/* Button */
+
+/* =================================
+   9. BUTTON
+================================= */
+
 .btn {
     display: inline-block;
     background-color: var(--brand-primary);
@@ -135,7 +227,11 @@ section {
     background-color: var(--brand-secondary);
 }
 
-/* Contact */
+
+/* =================================
+   10. CONTACT SECTION
+================================= */
+
 #contact {
     background-color: #DBEAFE;
     color: var(--text-dark);
@@ -144,7 +240,11 @@ section {
     text-align: center;
 }
 
-/* Footer */
+
+/* =================================
+   11. FOOTER
+================================= */
+
 footer {
     background-color: var(--brand-secondary);
     color: var(--white);
@@ -152,22 +252,36 @@ footer {
     padding: 20px;
 }
 
-/* Responsive Design */
+
+/* =================================
+   12. RESPONSIVE DESIGN
+================================= */
+
 @media (max-width: 768px) {
 
-    header {
+    .navbar {
         flex-direction: column;
         gap: 15px;
         text-align: center;
     }
 
-    nav {
+    .navbar nav {
         flex-wrap: wrap;
         justify-content: center;
     }
 
     main {
         width: 90%;
+    }
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero-content,
+    .hero-visual {
+        flex: 1 1 auto;
+        width: 100%;
     }
 
     .pricing-container {
