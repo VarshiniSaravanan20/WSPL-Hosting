@@ -1,7 +1,7 @@
 
-/* =====================================
+/* =================================
    1. GLOBAL STYLES
-===================================== */
+================================= */
 
 * {
     margin: 0;
@@ -15,9 +15,9 @@ html {
 
 body {
     font-family: Arial, Helvetica, sans-serif;
+    color: #243447;
+    background: #ffffff;
     line-height: 1.6;
-    color: #263445;
-    background-color: #ffffff;
 }
 
 a {
@@ -25,432 +25,712 @@ a {
     color: inherit;
 }
 
+.container {
+    width: 90%;
+    max-width: 1180px;
+    margin: auto;
+}
 
-/* =====================================
-   2. HEADER & NAVIGATION
-===================================== */
+.section {
+    padding: 85px 0;
+}
 
-.header {
-    background-color: #102a43;
-    color: #ffffff;
-    padding: 18px 8%;
+.eyebrow {
+    display: inline-block;
+    color: #1680c5;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+
+/* =================================
+   2. NAVIGATION
+================================= */
+
+.site-header {
+    background: #ffffff;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 .navbar {
+    min-height: 76px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 20px;
+    gap: 25px;
 }
 
 .logo {
     font-size: 24px;
-    font-weight: bold;
+    font-weight: 800;
+    color: #123d63;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: #1680c5;
 }
 
 .nav-links {
     display: flex;
     align-items: center;
     gap: 25px;
-    list-style: none;
 }
 
 .nav-links a {
-    color: #ffffff;
-    font-size: 15px;
-    transition: color 0.3s ease;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s;
 }
 
 .nav-links a:hover {
-    color: #64d8cb;
+    color: #1680c5;
+}
+
+.nav-button,
+.primary-btn,
+.contact-button {
+    background: #1769aa;
+    color: white;
+    padding: 12px 21px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 700;
+    display: inline-block;
+    transition: background 0.3s;
+}
+
+.nav-button:hover,
+.primary-btn:hover,
+.contact-button:hover {
+    background: #0d4d80;
 }
 
 
-/* =====================================
+/* =================================
    3. HERO SECTION
-===================================== */
+================================= */
 
 .hero {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 40px;
-    padding: 80px 8%;
-    background-color: #edf5ff;
+    background: linear-gradient(120deg, #edf6ff, #f7fbff);
+    padding: 95px 0;
 }
 
-.hero-content,
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 55px;
+}
+
+.hero-text,
 .hero-visual {
     flex: 1;
 }
 
-.hero-content h1 {
-    font-size: 42px;
-    line-height: 1.2;
-    margin-bottom: 20px;
-    color: #102a43;
+.hero-text h1 {
+    color: #123d63;
+    font-size: clamp(36px, 5vw, 58px);
+    line-height: 1.15;
+    margin-bottom: 22px;
 }
 
-.hero-content p {
-    font-size: 17px;
-    margin-bottom: 25px;
-    color: #526579;
+.hero-text h1 span {
+    display: block;
+    color: #1680c5;
 }
 
-.hero-visual {
-    text-align: center;
-    background-color: #ffffff;
-    padding: 45px 25px;
-    border-radius: 15px;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
-}
-
-.server-icon {
-    font-size: 65px;
-    margin-bottom: 15px;
-}
-
-.hero-visual h2 {
-    color: #1769aa;
-    margin-bottom: 10px;
-}
-
-
-/* =====================================
-   4. COMMON BUTTON STYLES
-===================================== */
-
-.btn {
-    display: inline-block;
-    padding: 12px 25px;
-    background-color: #1769aa;
-    color: #ffffff;
-    border: none;
-    border-radius: 6px;
-    font-size: 15px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: background-color 0.3s ease;
-}
-
-.btn:hover {
-    background-color: #0d4778;
-}
-
-
-/* =====================================
-   5. HOSTING PLANS SECTION
-===================================== */
-
-.plans {
-    padding: 70px 8%;
-    text-align: center;
-}
-
-.section-heading {
-    text-align: center;
+.hero-text > p {
+    max-width: 510px;
+    color: #657589;
+    font-size: 16px;
     margin-bottom: 30px;
 }
 
-.section-heading h2,
-.plans > h2 {
-    font-size: 32px;
-    color: #102a43;
-    margin-bottom: 10px;
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
 }
 
-.section-heading p,
-.plans > p {
-    color: #667788;
+.secondary-btn {
+    display: inline-block;
+    padding: 11px 21px;
+    border: 1px solid #1769aa;
+    border-radius: 6px;
+    color: #1769aa;
+    font-size: 14px;
+    font-weight: 700;
 }
 
-.pricing-container {
+.secondary-btn:hover {
+    background: #e1effb;
+}
+
+.hero-visual {
     display: flex;
     justify-content: center;
-    align-items: stretch;
-    gap: 25px;
-    margin-top: 35px;
 }
 
-.plan-card {
-    flex: 1;
-    padding: 30px 22px;
-    background-color: #ffffff;
-    border: 1px solid #dce5ee;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+.server-card {
+    width: 100%;
+    max-width: 390px;
+    min-height: 290px;
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 40px 30px;
     text-align: center;
-    transition: transform 0.3s ease;
+    box-shadow: 0 18px 45px rgba(18, 61, 99, 0.12);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
-.plan-card:hover {
-    transform: translateY(-5px);
-}
-
-.plan-card h3 {
-    font-size: 22px;
-    margin-bottom: 15px;
-    color: #102a43;
-}
-
-.plan-card h2 {
-    color: #1769aa;
-    font-size: 25px;
+.server-icon {
+    font-size: 75px;
+    color: #1680c5;
+    line-height: 1.3;
     margin-bottom: 12px;
 }
 
-.plan-card ul {
-    list-style: none;
-    margin-top: 20px;
+.server-card h3 {
+    color: #123d63;
+    font-size: 24px;
+    margin-bottom: 8px;
 }
 
-.plan-card li {
-    padding: 8px 0;
-    border-bottom: 1px solid #edf0f4;
+.server-card p {
+    color: #718096;
+}
+
+.server-status {
+    margin-top: 22px;
+    font-size: 12px;
+    color: #3c8061;
+    font-weight: 600;
+}
+
+.status-dot {
+    display: inline-block;
+    height: 8px;
+    width: 8px;
+    background: #2db879;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+
+/* =================================
+   4. SECTION HEADINGS
+================================= */
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 45px;
+}
+
+.section-heading h2 {
+    color: #123d63;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: #718096;
+}
+
+
+/* =================================
+   5. HOSTING PLANS
+================================= */
+
+.plans-section {
+    background: #ffffff;
+}
+
+.plans-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    align-items: stretch;
+}
+
+.plan-card {
+    position: relative;
+    padding: 32px 25px;
+    border: 1px solid #e1eaf2;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.plan-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(18, 61, 99, 0.10);
 }
 
 .plan-card.featured {
-    border: 2px solid #1769aa;
-    background-color: #f3f8ff;
+    border: 2px solid #1680c5;
 }
 
-
-/* =====================================
-   6. CALCULATOR SECTION
-===================================== */
-
-.calculator-section {
-    padding: 70px 8%;
-    background-color: #edf5ff;
+.plan-label {
+    color: #1680c5;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
 }
 
-.calculator {
-    max-width: 550px;
-    margin: 0 auto;
-    padding: 35px;
-    background-color: #ffffff;
-    border-radius: 15px;
-    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+.popular-label {
+    display: inline-block;
+    background: #e4f2ff;
+    color: #1769aa;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+    margin-bottom: 12px;
 }
 
-.calculator .section-heading {
+.plan-card h3 {
+    color: #123d63;
+    font-size: 25px;
+    margin: 12px 0;
+}
+
+.plan-description {
+    min-height: 50px;
+    color: #718096;
+    font-size: 13px;
+}
+
+.plan-price {
+    margin-top: 20px;
+    color: #1769aa;
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.plan-price small {
+    font-size: 13px;
+    font-weight: 400;
+    color: #718096;
+}
+
+.yearly-price {
+    color: #657589;
+    font-size: 14px;
+    margin: 8px 0 20px;
+}
+
+.yearly-price strong {
+    color: #27865d;
+}
+
+.plan-features {
+    list-style: none;
     margin-bottom: 25px;
 }
 
-.calculator .section-heading h2 {
-    font-size: 28px;
+.plan-features li {
+    font-size: 14px;
+    color: #526477;
+    padding: 8px 0;
+    border-bottom: 1px solid #edf1f5;
 }
 
-.calculator-form {
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
+.plan-features li::before {
+    content: "✓";
+    color: #21996b;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.plan-button {
+    display: block;
+    text-align: center;
+    padding: 12px;
+    border: 1px solid #1769aa;
+    color: #1769aa;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.plan-button:hover {
+    background: #1769aa;
+    color: white;
+}
+
+
+/* =================================
+   6. CALCULATOR
+================================= */
+
+.calculator-section {
+    background: #f1f7fc;
+}
+
+.calculator-layout {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.calculator-intro h2 {
+    font-size: 38px;
+    line-height: 1.2;
+    color: #123d63;
+    margin-bottom: 18px;
+}
+
+.calculator-intro > p {
+    color: #657589;
+    margin-bottom: 28px;
+}
+
+.calculator-note {
+    padding: 20px;
+    background: #e2f1ff;
+    border-left: 4px solid #1680c5;
+    border-radius: 5px;
+}
+
+.calculator-note strong {
+    color: #1769aa;
+    font-size: 18px;
+}
+
+.calculator-note p {
+    color: #657589;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.calculator-card {
+    background: #ffffff;
+    padding: 32px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(18, 61, 99, 0.08);
+}
+
+.calculator-card > h3 {
+    color: #123d63;
+    font-size: 23px;
+    margin-bottom: 25px;
 }
 
 .form-group {
-    display: flex;
-    flex-direction: column;
-    gap: 7px;
+    margin-bottom: 19px;
 }
 
 .form-group label {
-    font-weight: bold;
-    color: #263445;
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    color: #34495e;
+    margin-bottom: 7px;
 }
 
 .form-group input {
     width: 100%;
     padding: 13px;
-    font-size: 15px;
-    border: 1px solid #ccd6e0;
+    border: 1px solid #d6e0e9;
     border-radius: 6px;
-    outline: none;
+    font-size: 15px;
+    background: #ffffff;
 }
 
 .form-group input:focus {
-    border-color: #1769aa;
-    box-shadow: 0 0 0 3px rgba(23, 105, 170, 0.12);
+    outline: none;
+    border-color: #1680c5;
+    box-shadow: 0 0 0 3px rgba(22, 128, 197, 0.10);
 }
 
 .calculate-btn {
     width: 100%;
-    margin-top: 5px;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    background: #1769aa;
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
 }
 
-
-/* =====================================
-   7. CALCULATION RESULTS
-===================================== */
-
-.result {
-    margin-top: 30px;
-    padding: 22px;
-    background-color: #f3f8ff;
-    border-radius: 10px;
-    border: 1px solid #dce8f5;
+.calculate-btn:hover {
+    background: #0d4d80;
 }
 
-.result h3 {
-    color: #102a43;
+.error-message {
+    color: #c0392b;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.result-card {
+    background: #f2f7fc;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 24px;
+}
+
+.result-card h3 {
+    color: #123d63;
+    font-size: 18px;
     margin-bottom: 15px;
 }
 
-.result p {
+.result-row {
     display: flex;
     justify-content: space-between;
-    margin-bottom: 12px;
-    color: #526579;
+    gap: 15px;
+    margin: 10px 0;
+    font-size: 14px;
+    color: #536578;
 }
 
-.total-result {
-    margin-top: 18px;
-    padding-top: 15px;
-    border-top: 2px solid #dce5ee;
+.result-divider {
+    height: 1px;
+    background: #d5e1eb;
+    margin: 15px 0;
 }
 
-.total-result h3 {
+.result-row.grand-total {
     color: #1769aa;
-    margin-bottom: 0;
-    font-size: 20px;
+    font-size: 17px;
+    font-weight: 800;
 }
 
 
-/* =====================================
-   8. CONTACT SECTION
-===================================== */
+/* =================================
+   7. FEATURES
+================================= */
 
-.contact {
-    padding: 65px 8%;
+.features-section {
+    background: #ffffff;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.feature-card {
+    padding: 27px 20px;
     text-align: center;
-    background-color: #ffffff;
+    background: #f6f9fc;
+    border-radius: 10px;
+    border: 1px solid #edf1f5;
 }
 
-.contact h2 {
-    color: #102a43;
-    font-size: 30px;
+.feature-icon {
+    font-size: 35px;
     margin-bottom: 12px;
 }
 
-.contact p {
-    color: #667788;
-    margin-bottom: 22px;
+.feature-card h3 {
+    font-size: 17px;
+    color: #123d63;
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    font-size: 13px;
+    color: #718096;
 }
 
 
-/* =====================================
+/* =================================
+   8. CONTACT
+================================= */
+
+.contact-section {
+    background: #123d63;
+    color: white;
+    padding: 65px 0;
+}
+
+.contact-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.contact-content .eyebrow {
+    color: #91ceff;
+}
+
+.contact-content h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.contact-content p {
+    max-width: 600px;
+    color: #d2e0ed;
+}
+
+.contact-button {
+    background: white;
+    color: #123d63;
+    white-space: nowrap;
+}
+
+.contact-button:hover {
+    background: #e1effb;
+}
+
+
+/* =================================
    9. FOOTER
-===================================== */
+================================= */
 
 .footer {
-    padding: 22px;
-    background-color: #102a43;
-    color: #ffffff;
+    background: #0b2b48;
+    color: #d2e0ed;
+    padding: 30px 0;
+}
+
+.footer-content {
     text-align: center;
 }
 
+.footer-logo {
+    color: white;
+}
 
-/* =====================================
+.footer-content > p {
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.copyright {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    margin-top: 20px;
+    padding-top: 18px;
+}
+
+
+/* =================================
    10. RESPONSIVE DESIGN
-===================================== */
+================================= */
 
-/* Tablets */
-
-@media (max-width: 768px) {
+@media (max-width: 900px) {
 
     .navbar {
-        flex-direction: column;
+        flex-wrap: wrap;
+        padding: 15px 0;
     }
 
     .nav-links {
-        flex-wrap: wrap;
+        order: 3;
+        width: 100%;
         justify-content: center;
+        flex-wrap: wrap;
         gap: 15px;
     }
 
-    .hero {
-        flex-direction: column;
-        text-align: center;
-        padding: 55px 6%;
+    .hero-content {
+        gap: 30px;
     }
 
-    .hero-content,
-    .hero-visual {
-        width: 100%;
+    .calculator-layout {
+        gap: 35px;
     }
 
-    .hero-content h1 {
-        font-size: 34px;
-    }
-
-    .pricing-container {
-        flex-direction: column;
-    }
-
-    .plan-card {
-        width: 100%;
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
     }
 
 }
 
+@media (max-width: 650px) {
 
-/* Mobile Phones */
-
-@media (max-width: 480px) {
-
-    .header {
-        padding: 15px 5%;
+    .container {
+        width: 92%;
     }
 
-    .logo {
-        font-size: 21px;
+    .section {
+        padding: 60px 0;
+    }
+
+    .nav-button {
+        padding: 9px 12px;
+        font-size: 12px;
     }
 
     .nav-links {
-        gap: 10px 15px;
+        justify-content: flex-start;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+        padding-bottom: 5px;
     }
 
     .nav-links a {
-        font-size: 13px;
+        white-space: nowrap;
+        font-size: 12px;
     }
 
     .hero {
-        padding: 45px 5%;
+        padding: 65px 0;
     }
 
-    .hero-content h1 {
-        font-size: 29px;
+    .hero-content {
+        flex-direction: column;
+        align-items: stretch;
     }
 
-    .hero-content p {
-        font-size: 15px;
+    .hero-text h1 {
+        font-size: 38px;
     }
 
-    .plans {
-        padding: 50px 5%;
+    .hero-visual {
+        margin-top: 15px;
     }
 
-    .plans > h2 {
+    .plans-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .plan-card.featured {
+        order: -1;
+    }
+
+    .calculator-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .calculator-intro h2 {
+        font-size: 32px;
+    }
+
+    .calculator-card {
+        padding: 23px;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .contact-content h2 {
         font-size: 27px;
-    }
-
-    .calculator-section {
-        padding: 45px 5%;
-    }
-
-    .calculator {
-        padding: 22px 18px;
-    }
-
-    .calculator .section-heading h2 {
-        font-size: 23px;
-    }
-
-    .contact {
-        padding: 45px 5%;
-    }
-
-    .contact h2 {
-        font-size: 25px;
     }
 
 }
