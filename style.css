@@ -171,43 +171,130 @@ section h2 {
 }
 
 
-/* =================================
-   8. PRICING SECTION
-================================= */
-
-.pricing-container {
-    display: flex;
-    gap: 20px;
-    justify-content: center;
-    flex-wrap: wrap;
+/* Pricing Section */
+.pricing-section {
+    padding: 70px 8%;
+    background: #f8fafc;
 }
 
-.pricing-card {
-    flex: 1;
-    min-width: 220px;
-    padding: 25px;
-    background-color: var(--white);
+.pricing-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.pricing-heading h2 {
+    font-size: 32px;
+    color: #1e293b;
+    margin-bottom: 12px;
+}
+
+.pricing-heading p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+/* Three-column CSS Grid */
+.pricing {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Pricing Cards */
+.plan {
+    padding: 35px 25px;
+    border: 1px solid #e5e7eb;
     border-radius: 12px;
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    background: white;
+    text-align: center;
+    position: relative;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.pricing-card h3 {
-    color: var(--brand-primary);
-    margin-bottom: 10px;
+.plan:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
 }
 
-.price {
-    color: var(--brand-secondary);
-    font-size: 20px;
-    font-weight: bold;
-    margin-bottom: 15px;
-}
-
-.pricing-card ul {
-    padding-left: 20px;
+.plan h3 {
+    font-size: 23px;
+    color: #1e293b;
     margin-bottom: 20px;
 }
 
+/* Price */
+.price {
+    font-size: 32px;
+    font-weight: bold;
+    color: #2563eb;
+    margin-bottom: 25px;
+}
+
+.price span {
+    font-size: 14px;
+    font-weight: normal;
+    color: #64748b;
+}
+
+/* Plan Features */
+.plan ul {
+    list-style: none;
+    padding: 0;
+    margin: 25px 0;
+}
+
+.plan li {
+    padding: 12px 0;
+    border-bottom: 1px solid #f1f5f9;
+    color: #475569;
+}
+
+/* Choose Plan Button */
+.choose-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.choose-btn:hover {
+    background: #1d4ed8;
+}
+
+/* Most Popular Plan */
+.popular {
+    border: 2px solid #2563eb;
+}
+
+.badge {
+    position: absolute;
+    top: -13px;
+    right: 15px;
+    background: #f59e0b;
+    color: white;
+    padding: 7px 13px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Responsive Layout */
+@media (max-width: 768px) {
+    .pricing {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .pricing-section {
+        padding: 50px 6%;
+    }
+}
 
 /* =================================
    9. BUTTON
