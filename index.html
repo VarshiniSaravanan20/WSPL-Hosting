@@ -1,121 +1,294 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+    <!-- Basic Page Information -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WSPL Hosting</title>
+    <meta name="description" content="Reliable and affordable hosting solutions for your business.">
+
+    <title>WSPL | Hosting Solutions</title>
+
+    <!-- CSS Stylesheet -->
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<!-- Navigation Bar -->
-<header class="navbar">
-    <h1>WSPL Hosting</h1>
+    <!-- =========================
+         1. HEADER & NAVIGATION
+    ========================== -->
+    <header class="header">
+        <nav class="navbar">
 
-    <nav>
-        <a href="#features">Features</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#contact">Contact</a>
-    </nav>
-</header>
+            <div class="logo">
+                WSPL Hosting
+            </div>
 
-<!-- Hero Section -->
-<section class="hero">
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#plans">Hosting Plans</a></li>
+                <li><a href="#calculator">Calculator</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
 
-    <!-- Left Column -->
-    <div class="hero-content">
-        <h2>Reliable Hosting for Your Website</h2>
-
-        <p>
-            Experience fast, secure and affordable web hosting
-            with 24x7 customer support.
-        </p>
-
-        <a href="#pricing" class="btn">Explore Plans</a>
-    </div>
-
-    <!-- Right Column -->
-    <div class="hero-visual">
-        <div class="hosting-illustration">
-            <span>☁️</span>
-            <h3>WSPL Hosting</h3>
-            <p>Fast. Secure. Reliable.</p>
-        </div>
-    </div>
-
-</section>
+        </nav>
+    </header>
 
 
     <main>
 
-        <!-- Features Section -->
-        <section id="features">
-            <h2>Our Features</h2>
+        <!-- =========================
+             2. HERO SECTION
+        ========================== -->
+        <section class="hero" id="home">
 
-            <ul>
-                <li>SSD Storage</li>
-                <li>Free SSL Certificate</li>
-                <li>Daily Backups</li>
-                <li>24x7 Customer Support</li>
-            </ul>
+            <div class="hero-content">
+
+                <h1>Reliable Hosting for Your Business</h1>
+
+                <p>
+                    Fast, secure and affordable hosting solutions
+                    to help your business grow online.
+                </p>
+
+                <a href="#plans" class="btn">
+                    Explore Plans
+                </a>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="server-icon">☁️</div>
+
+                <h2>Powerful Server Hosting</h2>
+
+                <p>Performance. Security. Reliability.</p>
+
+            </div>
+
         </section>
-<!-- Pricing Section -->
-<section class="pricing-section" id="pricing">
-    <div class="pricing-heading">
-        <h2>Choose Your Hosting Plan</h2>
-        <p>Reliable hosting solutions for every stage of your journey.</p>
-    </div>
 
-    <div class="pricing">
 
-        <!-- Starter Plan -->
-        <div class="plan">
-            <h3>Starter</h3>
-            <p class="price">₹199 <span>/ month</span></p>
-            <ul>
-                <li>10 GB SSD Storage</li>
-                <li>100 GB Bandwidth</li>
-                <li>1 Website</li>
-                <li>Free SSL Certificate</li>
-            </ul>
-            <a href="#contact" class="choose-btn">Choose Plan</a>
-        </div>
+        <!-- =========================
+             3. HOSTING PLANS
+        ========================== -->
+        <section class="plans" id="plans">
 
-        <!-- Business Plan -->
-        <div class="plan popular">
-            <span class="badge">Most popular</span>
-            <h3>Business</h3>
-            <p class="price">₹499 <span>/ month</span></p>
-            <ul>
-                <li>50 GB SSD Storage</li>
-                <li>Unlimited Bandwidth</li>
-                <li>5 Websites</li>
-                <li>Free SSL Certificate</li>
-            </ul>
-            <a href="#contact" class="choose-btn">Choose Plan</a>
-        </div>
+            <div class="section-heading">
 
-        <!-- Pro Plan -->
-        <div class="plan">
-            <h3>Pro</h3>
-            <p class="price">₹999 <span>/ month</span></p>
-            <ul>
-                <li>100 GB SSD Storage</li>
-                <li>Unlimited Bandwidth</li>
-                <li>Unlimited Websites</li>
-                <li>Free SSL Certificate</li>
-            </ul>
-            <a href="#contact" class="choose-btn">Choose Plan</a>
-        </div>
+                <h2>Our Hosting Plans</h2>
 
-    </div>
-</section>
+                <p>Choose the right hosting plan for your needs.</p>
 
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2026 WSPL Hosting. All rights reserved.</p>
+            </div>
+
+            <div class="pricing-container">
+
+                <!-- Basic Plan -->
+                <article class="plan-card">
+
+                    <h3>Basic Plan</h3>
+
+                    <h2>₹149/month</h2>
+
+                    <p>Suitable for beginners</p>
+
+                    <ul>
+                        <li>1 Server</li>
+                        <li>Basic Storage</li>
+                        <li>Email Support</li>
+                    </ul>
+
+                </article>
+
+
+                <!-- Business Plan -->
+                <article class="plan-card featured">
+
+                    <h3>Business Plan</h3>
+
+                    <h2>₹249/month</h2>
+
+                    <p>Suitable for growing businesses</p>
+
+                    <ul>
+                        <li>Multiple Server Options</li>
+                        <li>Enhanced Storage</li>
+                        <li>Priority Support</li>
+                    </ul>
+
+                </article>
+
+
+                <!-- Premium Plan -->
+                <article class="plan-card">
+
+                    <h3>Premium Plan</h3>
+
+                    <h2>₹499/month</h2>
+
+                    <p>Suitable for advanced users</p>
+
+                    <ul>
+                        <li>High Performance</li>
+                        <li>Advanced Storage</li>
+                        <li>24/7 Support</li>
+                    </ul>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             4. SERVER PRICE CALCULATOR
+        ========================== -->
+        <section class="calculator-section" id="calculator">
+
+            <div class="calculator">
+
+                <div class="section-heading">
+
+                    <h2>Server Plan Cost Calculator</h2>
+
+                    <p>Calculate your total hosting expenses.</p>
+
+                </div>
+
+
+                <!-- Calculator Form -->
+                <div class="calculator-form">
+
+                    <div class="form-group">
+
+                        <label for="price">
+                            Plan Price (₹ per month)
+                        </label>
+
+                        <input
+                            type="number"
+                            id="price"
+                            placeholder="Enter plan price"
+                            min="0.01"
+                            step="0.01"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="months">
+                            Number of Months
+                        </label>
+
+                        <input
+                            type="number"
+                            id="months"
+                            placeholder="Enter number of months"
+                            min="1"
+                            step="1"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="servers">
+                            Number of Servers
+                        </label>
+
+                        <input
+                            type="number"
+                            id="servers"
+                            placeholder="Enter number of servers"
+                            min="1"
+                            step="1"
+                        >
+
+                    </div>
+
+
+                    <button
+                        type="button"
+                        id="calculate"
+                        class="btn calculate-btn"
+                    >
+                        Calculate Total
+                    </button>
+
+                </div>
+
+
+                <!-- Calculation Results -->
+                <div class="result">
+
+                    <h3>Price Summary</h3>
+
+                    <p id="subtotal">
+                        Subtotal: ₹0.00
+                    </p>
+
+                    <p id="gst">
+                        GST (18%): ₹0.00
+                    </p>
+
+                    <div class="total-result">
+
+                        <h3 id="total">
+                            Grand Total: ₹0.00
+                        </h3>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             5. CONTACT SECTION
+        ========================== -->
+        <section class="contact" id="contact">
+
+            <h2>Need Hosting Assistance?</h2>
+
+            <p>
+                Get in touch with our team for hosting solutions.
+            </p>
+
+            <a href="mailto:info@wspl.in" class="btn">
+                Contact Us
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         6. FOOTER
+    ========================== -->
+    <footer class="footer">
+
+        <p>
+            &copy; 2026 WSPL Hosting Solutions.
+            All Rights Reserved.
+        </p>
+
     </footer>
+
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
 
 </body>
 </html>

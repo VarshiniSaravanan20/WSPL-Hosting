@@ -1,7 +1,7 @@
 
-/* ==============================
-   1. Global Styles
-============================== */
+/* =====================================
+   1. GLOBAL STYLES
+===================================== */
 
 * {
     margin: 0;
@@ -9,54 +9,66 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    font-family: Arial, sans-serif;
-    color: #1e293b;
+    font-family: Arial, Helvetica, sans-serif;
     line-height: 1.6;
-    background: #ffffff;
+    color: #263445;
+    background-color: #ffffff;
 }
 
-img {
-    max-width: 100%;
-    height: auto;
+a {
+    text-decoration: none;
+    color: inherit;
 }
 
 
-/* ==============================
-   2. Navigation Bar
-============================== */
+/* =====================================
+   2. HEADER & NAVIGATION
+===================================== */
+
+.header {
+    background-color: #102a43;
+    color: #ffffff;
+    padding: 18px 8%;
+}
 
 .navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 18px 8%;
-    background: #ffffff;
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    gap: 20px;
 }
 
-.navbar a {
-    text-decoration: none;
-    color: #1e293b;
+.logo {
+    font-size: 24px;
+    font-weight: bold;
 }
 
-.navbar ul {
+.nav-links {
     display: flex;
-    list-style: none;
+    align-items: center;
     gap: 25px;
+    list-style: none;
 }
 
-.navbar a:hover {
-    color: #2563eb;
+.nav-links a {
+    color: #ffffff;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #64d8cb;
 }
 
 
-/* ==============================
-   3. Hero Section
-============================== */
+/* =====================================
+   3. HERO SECTION
+===================================== */
 
 .hero {
     display: flex;
@@ -64,10 +76,11 @@ img {
     align-items: center;
     gap: 40px;
     padding: 80px 8%;
-    background: #f8fafc;
+    background-color: #edf5ff;
 }
 
-.hero-content {
+.hero-content,
+.hero-visual {
     flex: 1;
 }
 
@@ -75,209 +88,369 @@ img {
     font-size: 42px;
     line-height: 1.2;
     margin-bottom: 20px;
-    color: #1e293b;
+    color: #102a43;
 }
 
 .hero-content p {
     font-size: 17px;
-    color: #64748b;
     margin-bottom: 25px;
+    color: #526579;
 }
 
 .hero-visual {
-    flex: 1;
+    text-align: center;
+    background-color: #ffffff;
+    padding: 45px 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
 }
+
+.server-icon {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.hero-visual h2 {
+    color: #1769aa;
+    margin-bottom: 10px;
+}
+
+
+/* =====================================
+   4. COMMON BUTTON STYLES
+===================================== */
 
 .btn {
     display: inline-block;
     padding: 12px 25px;
-    background: #2563eb;
-    color: white;
-    text-decoration: none;
+    background-color: #1769aa;
+    color: #ffffff;
+    border: none;
     border-radius: 6px;
+    font-size: 15px;
     font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
 }
 
 .btn:hover {
-    background: #1d4ed8;
+    background-color: #0d4778;
 }
 
 
-/* ==============================
-   4. Pricing Section
-============================== */
+/* =====================================
+   5. HOSTING PLANS SECTION
+===================================== */
 
-.pricing-section {
+.plans {
     padding: 70px 8%;
-    background: #f8fafc;
-}
-
-.pricing-heading {
     text-align: center;
-    margin-bottom: 45px;
 }
 
-.pricing-heading h2 {
+.section-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-heading h2,
+.plans > h2 {
     font-size: 32px;
-    color: #1e293b;
+    color: #102a43;
+    margin-bottom: 10px;
+}
+
+.section-heading p,
+.plans > p {
+    color: #667788;
+}
+
+.pricing-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.plan-card {
+    flex: 1;
+    padding: 30px 22px;
+    background-color: #ffffff;
+    border: 1px solid #dce5ee;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.plan-card:hover {
+    transform: translateY(-5px);
+}
+
+.plan-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #102a43;
+}
+
+.plan-card h2 {
+    color: #1769aa;
+    font-size: 25px;
     margin-bottom: 12px;
 }
 
-.pricing-heading p {
-    color: #64748b;
-    font-size: 16px;
+.plan-card ul {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.plan-card li {
+    padding: 8px 0;
+    border-bottom: 1px solid #edf0f4;
+}
+
+.plan-card.featured {
+    border: 2px solid #1769aa;
+    background-color: #f3f8ff;
 }
 
 
-/* Pricing Grid - Mobile First */
+/* =====================================
+   6. CALCULATOR SECTION
+===================================== */
 
-.pricing {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 25px;
-    max-width: 1100px;
-    margin: auto;
+.calculator-section {
+    padding: 70px 8%;
+    background-color: #edf5ff;
 }
 
-
-/* Pricing Cards */
-
-.plan {
-    padding: 35px 25px;
-    border: 1px solid #e5e7eb;
-    border-radius: 12px;
-    background: white;
-    text-align: center;
-    position: relative;
-    transition: transform 0.3s ease,
-                box-shadow 0.3s ease;
+.calculator {
+    max-width: 550px;
+    margin: 0 auto;
+    padding: 35px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
 }
 
-.plan:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
-}
-
-.plan h3 {
-    font-size: 23px;
-    color: #1e293b;
-    margin-bottom: 20px;
-}
-
-
-/* Pricing Amount */
-
-.price {
-    font-size: 32px;
-    font-weight: bold;
-    color: #2563eb;
+.calculator .section-heading {
     margin-bottom: 25px;
 }
 
-.price span {
-    font-size: 14px;
-    font-weight: normal;
-    color: #64748b;
+.calculator .section-heading h2 {
+    font-size: 28px;
 }
 
-
-/* Plan Features */
-
-.plan ul {
-    list-style: none;
-    padding: 0;
-    margin: 25px 0;
+.calculator-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
 }
 
-.plan li {
-    padding: 12px 0;
-    border-bottom: 1px solid #f1f5f9;
-    color: #475569;
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
 }
 
-
-/* Choose Plan Button */
-
-.choose-btn {
-    display: inline-block;
-    padding: 12px 25px;
-    background: #2563eb;
-    color: white;
-    text-decoration: none;
-    border-radius: 6px;
-    font-weight: 600;
-    transition: background 0.3s ease;
-}
-
-.choose-btn:hover {
-    background: #1d4ed8;
-}
-
-
-/* Most Popular Plan */
-
-.popular {
-    border: 2px solid #2563eb;
-}
-
-.badge {
-    position: absolute;
-    top: -13px;
-    right: 15px;
-    background: #f59e0b;
-    color: white;
-    padding: 7px 13px;
-    border-radius: 999px;
-    font-size: 12px;
+.form-group label {
     font-weight: bold;
+    color: #263445;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px;
+    font-size: 15px;
+    border: 1px solid #ccd6e0;
+    border-radius: 6px;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #1769aa;
+    box-shadow: 0 0 0 3px rgba(23, 105, 170, 0.12);
+}
+
+.calculate-btn {
+    width: 100%;
+    margin-top: 5px;
 }
 
 
-/* ==============================
-   5. Responsive Design
-============================== */
+/* =====================================
+   7. CALCULATION RESULTS
+===================================== */
 
-/* Desktop: Three Pricing Columns */
+.result {
+    margin-top: 30px;
+    padding: 22px;
+    background-color: #f3f8ff;
+    border-radius: 10px;
+    border: 1px solid #dce8f5;
+}
 
-@media (min-width: 768px) {
+.result h3 {
+    color: #102a43;
+    margin-bottom: 15px;
+}
 
-    .pricing {
-        grid-template-columns: repeat(3, 1fr);
+.result p {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    color: #526579;
+}
+
+.total-result {
+    margin-top: 18px;
+    padding-top: 15px;
+    border-top: 2px solid #dce5ee;
+}
+
+.total-result h3 {
+    color: #1769aa;
+    margin-bottom: 0;
+    font-size: 20px;
+}
+
+
+/* =====================================
+   8. CONTACT SECTION
+===================================== */
+
+.contact {
+    padding: 65px 8%;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.contact h2 {
+    color: #102a43;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.contact p {
+    color: #667788;
+    margin-bottom: 22px;
+}
+
+
+/* =====================================
+   9. FOOTER
+===================================== */
+
+.footer {
+    padding: 22px;
+    background-color: #102a43;
+    color: #ffffff;
+    text-align: center;
+}
+
+
+/* =====================================
+   10. RESPONSIVE DESIGN
+===================================== */
+
+/* Tablets */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
     }
 
-}
-
-
-/* Mobile: Responsive Hero and Navigation */
-
-@media (max-width: 767px) {
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
 
     .hero {
         flex-direction: column;
         text-align: center;
-        padding: 50px 6%;
+        padding: 55px 6%;
+    }
+
+    .hero-content,
+    .hero-visual {
+        width: 100%;
     }
 
     .hero-content h1 {
-        font-size: 32px;
+        font-size: 34px;
     }
 
-    .navbar {
+    .pricing-container {
+        flex-direction: column;
+    }
+
+    .plan-card {
+        width: 100%;
+    }
+
+}
+
+
+/* Mobile Phones */
+
+@media (max-width: 480px) {
+
+    .header {
         padding: 15px 5%;
     }
 
-    .navbar ul {
-        gap: 12px;
-        flex-wrap: wrap;
+    .logo {
+        font-size: 21px;
     }
 
-    .pricing-section {
-        padding: 50px 6%;
+    .nav-links {
+        gap: 10px 15px;
     }
 
-    .pricing {
-        grid-template-columns: 1fr;
-        gap: 30px;
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 45px 5%;
+    }
+
+    .hero-content h1 {
+        font-size: 29px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .plans {
+        padding: 50px 5%;
+    }
+
+    .plans > h2 {
+        font-size: 27px;
+    }
+
+    .calculator-section {
+        padding: 45px 5%;
+    }
+
+    .calculator {
+        padding: 22px 18px;
+    }
+
+    .calculator .section-heading h2 {
+        font-size: 23px;
+    }
+
+    .contact {
+        padding: 45px 5%;
+    }
+
+    .contact h2 {
+        font-size: 25px;
     }
 
 }
