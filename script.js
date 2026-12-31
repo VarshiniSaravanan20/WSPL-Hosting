@@ -307,3 +307,146 @@ calculateBtn.addEventListener("click", calculateTotal);
 updatePrices();
 
 calculateTotal();
+
+/* =================================
+   CONTACT SALES FORM VALIDATION
+================================= */
+
+const salesForm = document.getElementById("sales-form");
+
+if (salesForm) {
+
+    const salesFields = {
+        name: document.getElementById("sales-name"),
+        company: document.getElementById("sales-company"),
+        email: document.getElementById("sales-email"),
+        phone: document.getElementById("sales-phone"),
+        plan: document.getElementById("sales-plan"),
+        message: document.getElementById("sales-message")
+    };
+
+    const salesSuccess = document.getElementById("sales-success");
+
+    // Get the validation error for each field
+    function getSalesFieldError(fieldName, value) {
+
+        if (value === "") {
+            return "This field is required.";
+        }
+
+        if (fieldName === "email") {
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (!emailPattern.test(value)) {
+                return "Please enter a valid email address.";
+            }
+        }
+
+        if (fieldName === "phone") {
+            const phonePattern = /^\d{10}$/;
+
+            if (!phonePattern.test(value)) {
+                return "Phone number must contain exactly 10 digits.";
+            }
+        }
+
+        return "";
+    }
+
+    // Validate one field
+    function validateSalesField(fieldName) {
+
+        const field = salesFields[fieldName];
+        const errorElement = document.getElementById(
+            `sales-${fieldName}-error`
+        );
+
+        const value = field.value.trim();
+        const errorMessage = getSalesFieldError(fieldName, value);
+
+        errorElement.textContent = errorMessage;
+
+        if (errorMessage !== "") {
+            field.classList.add("invalid");
+            field.setAttribute("aria-invalid", "true");
+            return false;
+        }
+
+        field.classList.remove("invalid");
+        field.removeAttribute("aria-invalid");
+
+        return true;
+    }
+
+    // Validate fields as the user types or changes a selection
+    Object.keys(salesFields).forEach(function (fieldName) {
+
+        const field = salesFields[fieldName];
+
+        field.addEventListener("input", function () {
+            validateSalesField(fieldName);
+            salesSuccess.textContent = "";
+        });
+
+        field.addEventListener("change", function () {
+            validateSalesField(fieldName);
+            salesSuccess.textContent = "";
+        });
+
+    });
+
+    // Handle form submission
+    salesForm.addEventListener("submit", function (event) {
+
+        event.preventDefault();
+
+        salesSuccess.textContent = "";
+
+        let isFormValid = true;
+        let firstInvalidField = null;
+
+        // Validate every field before submission
+        Object.keys(salesFields).forEach(function (fieldName) {
+
+            const isValid = validateSalesField(fieldName);
+
+            if (!isValid) {
+                isFormValid = false;
+
+                if (!firstInvalidField) {
+                    firstInvalidField = salesFields[fieldName];
+                }
+            }
+
+        });
+
+        // Stop if any field is invalid
+        if (!isFormValid) {
+            firstInvalidField.focus();
+            return;
+        }
+
+        // Show success message
+        salesSuccess.textContent =
+            "Thank you! Your sales enquiry has been submitted successfully.";
+
+        // Reset the form after successful validation
+        salesForm.reset();
+
+        // Clear validation styles and error messages
+        Object.keys(salesFields).forEach(function (fieldName) {
+
+            const field = salesFields[fieldName];
+
+            field.classList.remove("invalid");
+            field.removeAttribute("aria-invalid");
+
+            document.getElementById(
+                `sales-${fieldName}-error`
+            ).textContent = "";
+
+        });
+
+    });
+
+}

@@ -31,6 +31,7 @@
             </ul>
 
             <a href="#pricing" class="btn nav-btn">Get Started</a>
+            <a href="#contact-sales">Contact Sales</a>
 
         </nav>
     </header>
@@ -380,6 +381,86 @@
         </a>
 
     </section>
+
+
+<!-- Contact Sales Section -->
+<section class="sales-section" id="contact-sales">
+    <div class="sales-container">
+
+        <div class="sales-heading">
+            <h2>Contact Sales</h2>
+            <p>Need help choosing the right hosting plan? Contact our sales team.</p>
+        </div>
+
+        <form id="sales-form" class="sales-form" novalidate>
+
+            <div class="sales-form-grid">
+
+                <!-- Name -->
+                <div class="sales-form-group">
+                    <label for="sales-name">Full Name *</label>
+                    <input type="text" id="sales-name" name="name"
+                        placeholder="Enter your full name">
+                    <small class="field-error" id="sales-name-error"></small>
+                </div>
+
+                <!-- Company -->
+                <div class="sales-form-group">
+                    <label for="sales-company">Company Name *</label>
+                    <input type="text" id="sales-company" name="company"
+                        placeholder="Enter your company name">
+                    <small class="field-error" id="sales-company-error"></small>
+                </div>
+
+                <!-- Email -->
+                <div class="sales-form-group">
+                    <label for="sales-email">Email Address *</label>
+                    <input type="email" id="sales-email" name="email"
+                        placeholder="example@email.com">
+                    <small class="field-error" id="sales-email-error"></small>
+                </div>
+
+                <!-- Phone -->
+                <div class="sales-form-group">
+                    <label for="sales-phone">Phone Number *</label>
+                    <input type="tel" id="sales-phone" name="phone"
+                        placeholder="Enter 10-digit phone number"
+                        maxlength="10" inputmode="numeric">
+                    <small class="field-error" id="sales-phone-error"></small>
+                </div>
+
+                <!-- Plan -->
+                <div class="sales-form-group">
+                    <label for="sales-plan">Plan of Interest *</label>
+                    <select id="sales-plan" name="plan">
+                        <option value="">Select a hosting plan</option>
+                        <option value="Basic">Basic Plan</option>
+                        <option value="Standard">Standard Plan</option>
+                        <option value="Premium">Premium Plan</option>
+                        <option value="Custom">Custom Plan</option>
+                    </select>
+                    <small class="field-error" id="sales-plan-error"></small>
+                </div>
+
+                <!-- Message -->
+                <div class="sales-form-group sales-full-width">
+                    <label for="sales-message">Message *</label>
+                    <textarea id="sales-message" name="message"
+                        rows="5" placeholder="Tell us about your requirements"></textarea>
+                    <small class="field-error" id="sales-message-error"></small>
+                </div>
+
+            </div>
+
+            <button type="submit" class="sales-submit-btn">
+                Submit Enquiry
+            </button>
+
+            <p id="sales-success" class="sales-success" role="status"></p>
+
+        </form>
+    </div>
+</section>
 
 
     <!-- FOOTER -->

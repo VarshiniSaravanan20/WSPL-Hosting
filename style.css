@@ -685,3 +685,146 @@ footer {
     }
 
 }
+
+/* ==============================
+   CONTACT SALES SECTION
+============================== */
+
+.sales-section {
+    padding: 70px 20px;
+    background: #f5f7fb;
+}
+
+.sales-container {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.sales-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.sales-heading h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+    color: #172554;
+}
+
+.sales-heading p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.sales-form {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+}
+
+.sales-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.sales-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sales-form-group label {
+    font-weight: 600;
+    color: #334155;
+}
+
+.sales-form-group input,
+.sales-form-group select,
+.sales-form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font: inherit;
+    box-sizing: border-box;
+    outline: none;
+    background: #fff;
+}
+
+.sales-form-group input:focus,
+.sales-form-group select:focus,
+.sales-form-group textarea:focus {
+    border-color: #2563eb;
+}
+
+.sales-form-group textarea {
+    resize: vertical;
+}
+
+.sales-full-width {
+    grid-column: 1 / -1;
+}
+
+/* Invalid field highlight */
+.sales-form-group .invalid {
+    border: 1px solid #dc2626;
+    background: #fffafa;
+}
+
+.field-error {
+    color: #dc2626;
+    font-size: 13px;
+    min-height: 16px;
+}
+
+.sales-submit-btn {
+    margin-top: 25px;
+    padding: 13px 28px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.sales-submit-btn:hover {
+    background: #1d4ed8;
+}
+
+.sales-success {
+    margin-top: 18px;
+    color: #15803d;
+    font-weight: 600;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    .sales-section {
+        padding: 45px 15px;
+    }
+
+    .sales-form {
+        padding: 22px;
+    }
+
+    .sales-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sales-full-width {
+        grid-column: auto;
+    }
+
+    .sales-heading h2 {
+        font-size: 26px;
+    }
+
+    .sales-submit-btn {
+        width: 100%;
+    }
+}
